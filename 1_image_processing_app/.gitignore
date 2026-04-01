@@ -1,0 +1,13 @@
+# Rust build output
+/target
+
+/.claude
+
+# LaTeX build artifacts (the report PDF in docs/ is kept on purpose)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

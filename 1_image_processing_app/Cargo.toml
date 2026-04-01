@@ -1,0 +1,11 @@
+[package]
+name = "Image_processing_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.33"
+egui_plot = "0.34"
+image = "0.25"
+rfd = "0.15"
+thiserror = "2"
